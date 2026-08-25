@@ -1,0 +1,1 @@
+The [SCoA Specifications](https://github.com/mounaiban/studycapt/blob/main/docs/specs-scoa.md) have been moved to the Studycapt repository. Please update all bookmarks or links as necessary.
