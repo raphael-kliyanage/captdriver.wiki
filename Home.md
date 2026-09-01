@@ -12,7 +12,7 @@ only accept the proprietary [[Canon Advanced Printing Technology (CAPT)|SPECS:-C
 protocol and the associated compression formats. This includes many,
 but not all LBP Canon laser printers sold until the early 2010s.
 
-Such printers were part of the "Laser Shot" or i-SENSYS range worldwide,
+Such printers were part of the "Laser Shot" or "i-SENSYS" range worldwide,
 depending on marketing region, and the Satera range in Japan.
 [CAPT-only devices from the imageCLASS and imageRUNNER product lines][ibm]
 have also been documented.

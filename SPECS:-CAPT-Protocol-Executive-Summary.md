@@ -92,6 +92,3 @@ CAPT appears to be an implementation of the [Remote Procedure Call](https://en.w
 
 ### Device-specific Commands
 Device-specific commands have been found on some devices, presumably to cater for its capabilities and characteristics.
-
-### Project's file
-The adaptation of CAPT-Protocol can be found 
